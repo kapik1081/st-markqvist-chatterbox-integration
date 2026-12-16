@@ -4,7 +4,7 @@
     "loading_order": 9,
     "dependencies": ["tts"],
     "js": "index.js",
-    "homePage": "https://github.com/st_chatterbox_markqvist_tts",
+    "homePage": "https://github.com/kapik1081/st-markqvist-chatterbox-integration",
     "hooks": {
         "activate": "init"
     }
