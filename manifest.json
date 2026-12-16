@@ -1,0 +1,11 @@
+{
+    "display_name": "Chatterbox (markqvist)",
+    "version": "1.0.0",
+    "loading_order": 9,
+    "dependencies": ["tts"],
+    "js": "index.js",
+    "homePage": "https://github.com/st_chatterbox_markqvist_tts",
+    "hooks": {
+        "activate": "init"
+    }
+}
